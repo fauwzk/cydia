@@ -3,15 +3,15 @@ Label: Atelier 4S
 Suite: stable
 Version: 1.1
 Codename: ios
-Date: Thu, 31 Dec 2026 11:46:23 GMT
+Date: Thu, 31 Dec 2026 11:48:16 GMT
 Architectures: iphoneos-arm
 Components: main
 Description: Applis et tweaks pour iPhone 4S sous iOS 6
 MD5Sum:
- c76d5f17ad6a7b28e15391bf3fcfb93e 22266 Packages
- a92ba64e709e783b4aaba199ad958d1b 5364 Packages.bz2
- 1977801498d8fa4fb9508739d2269008 5768 Packages.gz
+ 55d682fd8eb2ea3b3c06eb289d61810a 24171 Packages
+ e5533c3cf83e74c5f6516af4c2a76d1a 5510 Packages.bz2
+ a9da6036890eac592df8aad1d8ba72a7 5969 Packages.gz
 SHA256:
- d291f7ea868ea963b8c4c8c2c11188e744039300ab6ff3bd4bb067e547fea3d0 22266 Packages
- 54d3ecdd69e643f91967dfce72025c5d7bcd777d4944a19d522e95235a2b17be 5364 Packages.bz2
- 1b4d4f94d356a15915f5f0e989b1d4d2adfed39132a6a04e16077ddf24c55170 5768 Packages.gz
+ 49f6c42a5e56bceaa7f612e52496a32df888063dc4b083f713e6279afb1326bd 24171 Packages
+ 3f78d568a7f603803a513c28ad7c81e07dc2bd26e4e0369bbc398a2c5ba36b33 5510 Packages.bz2
+ a61c623d1ab2c10dda49c89fb1a7ee38ab8fdb81e91b1daea710509fa6155372 5969 Packages.gz
