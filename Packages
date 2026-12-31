@@ -6,132 +6,32 @@ Section: Tweaks
 Depends: mobilesubstrate, firmware (>= 6.0), firmware (<< 7.0)
 Maintainer: Atelier 4S <local@localhost>
 Author: Atelier 4S <local@localhost>
-Description: Bibliotheque d'apps et widgets sur l'ecran d'accueil.
+Depiction: https://fauwzk.github.io/cydia/fiches/fr.accueil.tweak.html
+Homepage: https://fauwzk.github.io/cydia/
+Description: Widgets, bibliothèque d'applis et recherche sur l'écran d'accueil.
 Filename: ./debs/accueil_1.9.1_iphoneos-arm.deb
-Size: 411046
-MD5sum: 29c06cfd20fc6c1be886b0dc9a4c26c9
-SHA1: 5be1cb99335ef5cb302ca85c8b8b25b99af9c928
-SHA256: df5a7595d68eacae4b536826edb3c32328e6c112d99ed0abc8df93514b59baa3
-
-Package: fr.bouclier.pubs
-Name: Bouclier
-Version: 1.1
-Architecture: iphoneos-arm
-Section: Tweaks
-Depends: bash, coreutils, sed, grep, uikittools, firmware (>= 6.0), firmware (<< 7.0)
-Maintainer: Atelier 4S <local@localhost>
-Author: Atelier 4S <local@localhost>
-Description: Bloque les publicites et les pisteurs dans toutes les apps. Liste de Peter Lowe (pgl.yoyo.org).
-Filename: ./debs/bouclier_1.1_iphoneos-arm.deb
-Size: 406554
-MD5sum: 6dd33150d5149cb1c65a2706873cdcae
-SHA1: 276d0b243dc6c3048759a48e8b1ec48007981dd9
-SHA256: bceae5a62724c93c9a99bef4431a21baf3717d545310b7f8ac165f63bbfaa15b
-
-Package: fr.cap.musique
-Name: Cap Musique
-Version: 1.0
-Architecture: iphoneos-arm
-Section: Tweaks
-Depends: mobilesubstrate, firmware (>= 6.0), firmware (<< 7.0)
-Maintainer: Atelier 4S <local@localhost>
-Author: Atelier 4S <local@localhost>
-Description: Affiche la musique en cours dans le tableau de bord de Cap.
-Filename: ./debs/cap-musique_1.0_iphoneos-arm.deb
-Size: 6692
-MD5sum: 5a0b735f6e7280c2befb7e9918737679
-SHA1: 27bb4ef69c05e427279857e497a8e6a91d6da2ef
-SHA256: 0f5d80adb34b3f8d4c0c6e78221443633bc3404d398713b0fe57687026392708
-
-Package: fr.causette.siri
-Name: Causette, mode Siri
-Version: 1.0
-Architecture: iphoneos-arm
-Section: Tweaks
-Depends: mobilesubstrate, libactivator, firmware (>= 6.0), firmware (<< 7.0)
-Maintainer: Atelier 4S <local@localhost>
-Author: Atelier 4S <local@localhost>
-Description: Appui long sur Home pour parler à Causette.
-Filename: ./debs/causette-siri_1.0_iphoneos-arm.deb
-Size: 4772
-MD5sum: d914e4343fffb5eb120bfc6cffb9c230
-SHA1: f3163720bd42666cd8c29fde7428c889df2c3bb9
-SHA256: 5e28c0a286301d81e1ec30f8b30cdcfaf02476dca9a76fe25461091535e847ed
+Size: 411336
+MD5sum: 3555b8e63186e7b86ce6f3d2fbc8a544
+SHA1: 10c260cb9b450b111123370c4c0200f0ff4f8c53
+SHA256: 3aaf284045f438fa4282619fbcce4bc4046bf66aeb477c4001b0a4492f61e208
 
 Package: fr.dock.cinq
 Name: Dock Cinq
-Version: 2.1
+Version: 2.2
 Architecture: iphoneos-arm
 Section: Tweaks
-Depends: mobilesubstrate, firmware (>= 6.0), firmware (<< 7.0)
+Depends: mobilesubstrate, preferenceloader, firmware (>= 6.0), firmware (<< 7.0)
 Maintainer: Atelier 4S <local@localhost>
 Author: Atelier 4S <local@localhost>
-Description: Jusqu a sept icones dans un dock arrondi.
-Filename: ./debs/dock-cinq_2.1_iphoneos-arm.deb
-Size: 7448
-MD5sum: 6fc68047abd8e01393ae7d3d47f396e7
-SHA1: c4bd83f937d6095a3f02a47ce274129114827716
-SHA256: c5a3d6491df7fef3bd8c18f064fa3d5573e8b9a0d839aaf58e2455003090d300
-
-Package: fr.atelier.miroir
-Name: Miroir
-Version: 1.0
-Architecture: iphoneos-arm
-Section: Tweaks
-Depends: mobilesubstrate, firmware (>= 6.0), firmware (<< 7.0)
-Maintainer: Atelier 4S <local@localhost>
-Author: Atelier 4S <local@localhost>
-Description: Envoie l ecran et le son de l iPhone au PC par le cable USB. Demande la fenetre Miroir sur le PC.
-Filename: ./debs/miroir_1.0_iphoneos-arm.deb
-Size: 10104
-MD5sum: 060ad41c6c73f1309bf8edf53a593d1c
-SHA1: cae01b566fab11b1f53df25da835a9b3c0054cb7
-SHA256: 981bbfe7b817fb6c381c82ef344191b70e58a5061f6e86ed59bdf0c761963183
-
-Package: fr.atelier.pleinecran
-Name: Plein Ecran
-Version: 1.0
-Architecture: iphoneos-arm
-Section: Tweaks
-Depends: mobilesubstrate, firmware (>= 6.0), firmware (<< 7.0)
-Maintainer: Atelier 4S <local@localhost>
-Author: Atelier 4S <local@localhost>
-Description: Corrige Cydia quand il s affiche dans un coin de l ecran.
-Filename: ./debs/plein-ecran_1.0_iphoneos-arm.deb
-Size: 2556
-MD5sum: 276cc0dbba10bfb03d76c96e896f3f85
-SHA1: 15b7a568e38256f1be04f350a151d9e5da080432
-SHA256: ffbdc1b2e2c40fc31fdb0f77119c3ef783f1f0a27bd60e44b7160c365be34661
-
-Package: fr.retromail.vive
-Name: Plume toujours prête
-Version: 1.0
-Architecture: iphoneos-arm
-Section: Tweaks
-Depends: mobilesubstrate, firmware (>= 6.0), firmware (<< 7.0)
-Maintainer: Atelier 4S <local@localhost>
-Author: Atelier 4S <local@localhost>
-Description: Relance Plume comme Mail, au démarrage et après une fermeture dans le multitâche.
-Filename: ./debs/plume-vive_1.0_iphoneos-arm.deb
-Size: 3256
-MD5sum: c7f4c789654c0a1d155a573a93feb6ac
-SHA1: 616fecea273a2f3905ef2232d2b6040783dbb317
-SHA256: a2453ef3f7abad13d38fa76d04b681f1cdebfcd0e079a7871c03b1792905a6ad
-
-Package: fr.relance.tweak
-Name: Relance
-Version: 1.0
-Architecture: iphoneos-arm
-Section: Tweaks
-Depends: mobilesubstrate, firmware (>= 6.0), firmware (<< 7.0)
-Maintainer: Atelier 4S <local@localhost>
-Author: Atelier 4S <local@localhost>
-Description: Respring et redémarrage depuis l'app Relance.
-Filename: ./debs/relance_1.0_iphoneos-arm.deb
-Size: 2826
-MD5sum: fe3c7d2e3f1f3dc2634eb84ee37b4c08
-SHA1: ab1317b1bed931075faad6e81e9163e26ced799a
-SHA256: 1b524d175e149866ee9402d062893760b1c303cfd817015667186a51e067b87b
+Depiction: https://fauwzk.github.io/cydia/fiches/fr.dock.cinq.html
+Homepage: https://fauwzk.github.io/cydia/
+Description: Un dock à ton goût : thèmes, dispositions et jusqu'à sept icônes.
+ Demande PreferenceLoader.
+Filename: ./debs/dock-cinq_2.2_iphoneos-arm.deb
+Size: 15918
+MD5sum: 87c3cc7ff2b06b45b2b34de937c40932
+SHA1: fcaa12e987194f3604a20db669fff4e57bb267c1
+SHA256: 027f07bb0c2acf8c5b80ae96f259bb09245fe5afcf056d815186067d8e70a67a
 
 Package: fr.multitache.toutfermer
 Name: Tout Fermer
@@ -141,25 +41,570 @@ Section: Tweaks
 Depends: mobilesubstrate, firmware (>= 6.0), firmware (<< 7.0)
 Maintainer: Atelier 4S <local@localhost>
 Author: Atelier 4S <local@localhost>
-Description: Ajoute au multitache un bouton Tout fermer et une page de luminosite.
+Depiction: https://fauwzk.github.io/cydia/fiches/fr.multitache.toutfermer.html
+Homepage: https://fauwzk.github.io/cydia/
+Description: Un bouton pour tout fermer et la luminosité dans le multitâche.
 Filename: ./debs/tout-fermer_1.1_iphoneos-arm.deb
-Size: 11100
-MD5sum: 7c8e0935eec1c7da4b502605ffb0399d
-SHA1: 6e17fe7de765b5bd7c212c1732d973b0e1268e61
-SHA256: 6644d2602dd85c1ee35c9d7fdb93b5bc2b7a8640dcc7614c233f7d76b27630ad
+Size: 11166
+MD5sum: 98f98fad409e165639606bc6cb2b5af7
+SHA1: 5671e43b72fda5ece59e822ad7fd83a8e7b055a6
+SHA256: b7fb4d576003f0f67093a505ed2586acba2b205d2fbfa71e31d6b8da6e104039
+
+Package: fr.bouclier.pubs
+Name: Bouclier
+Version: 1.1
+Architecture: iphoneos-arm
+Section: Tweaks
+Depends: bash, coreutils, sed, grep, uikittools, firmware (>= 6.0), firmware (<< 7.0)
+Maintainer: Atelier 4S <local@localhost>
+Author: Atelier 4S <local@localhost>
+Depiction: https://fauwzk.github.io/cydia/fiches/fr.bouclier.pubs.html
+Homepage: https://fauwzk.github.io/cydia/
+Description: Bloque les publicités et les pisteurs dans toutes les applis.
+Filename: ./debs/bouclier_1.1_iphoneos-arm.deb
+Size: 406576
+MD5sum: d246875a258a162d6b40359d7aa14361
+SHA1: 3676f006178341c3238ec2fa2456f45508dc9d25
+SHA256: 3f5e640ee6027643d2a98e955580666cf0f1ca46f6da071194eec7e9abd9f816
+
+Package: fr.atelier.pleinecran
+Name: Plein Écran
+Version: 1.0
+Architecture: iphoneos-arm
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 6.0), firmware (<< 7.0)
+Maintainer: Atelier 4S <local@localhost>
+Author: Atelier 4S <local@localhost>
+Depiction: https://fauwzk.github.io/cydia/fiches/fr.atelier.pleinecran.html
+Homepage: https://fauwzk.github.io/cydia/
+Description: Remet Cydia en plein écran quand il s'affiche dans un coin.
+Filename: ./debs/plein-ecran_1.0_iphoneos-arm.deb
+Size: 2610
+MD5sum: b1cb109fefb411456be89e4c8339147f
+SHA1: 3fcf2d197e28d98ba9b8f4755bc577497561c13b
+SHA256: fa53989e6be937909ea1eb670a78d6ec662b33f756d6c1f0ccca2ea336242c0e
+
+Package: fr.atelier.miroir
+Name: Miroir
+Version: 1.0
+Architecture: iphoneos-arm
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 6.0), firmware (<< 7.0)
+Maintainer: Atelier 4S <local@localhost>
+Author: Atelier 4S <local@localhost>
+Depiction: https://fauwzk.github.io/cydia/fiches/fr.atelier.miroir.html
+Homepage: https://fauwzk.github.io/cydia/
+Description: Envoie l'écran et le son de l'iPhone au PC, par le câble USB.
+ Demande la fenêtre Miroir sur le PC.
+Filename: ./debs/miroir_1.0_iphoneos-arm.deb
+Size: 10170
+MD5sum: 2ed3a93be19955c2c326d93ed84047b6
+SHA1: e56a54c637be59e29b22915e5c0c09a5d51c4a2a
+SHA256: 30a47e5ccb7194452a68cba0f5c1d137be0057b3dec3d988f3b485e170274c67
+
+Package: fr.relance.tweak
+Name: Relance (tweak)
+Version: 1.0
+Architecture: iphoneos-arm
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 6.0), firmware (<< 7.0)
+Maintainer: Atelier 4S <local@localhost>
+Author: Atelier 4S <local@localhost>
+Depiction: https://fauwzk.github.io/cydia/fiches/fr.relance.tweak.html
+Homepage: https://fauwzk.github.io/cydia/
+Description: Le moteur de l'appli Relance.
+ Demande l'appli Relance.
+Filename: ./debs/relance_1.0_iphoneos-arm.deb
+Size: 2876
+MD5sum: 367e55e88f39e6d75165837321c9f2e7
+SHA1: ec531f5f309aeb47217a2d3e74bb9351aa595dfd
+SHA256: bb992e52219c6956b39646fb61ca65f23f7d48e5acf3cec58a9f4807d1361502
+
+Package: fr.cap.musique
+Name: Cap Musique
+Version: 1.0
+Architecture: iphoneos-arm
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 6.0), firmware (<< 7.0)
+Maintainer: Atelier 4S <local@localhost>
+Author: Atelier 4S <local@localhost>
+Depiction: https://fauwzk.github.io/cydia/fiches/fr.cap.musique.html
+Homepage: https://fauwzk.github.io/cydia/
+Description: Affiche la musique en cours dans le tableau de bord de Cap.
+ Demande l'appli Cap.
+Filename: ./debs/cap-musique_1.0_iphoneos-arm.deb
+Size: 6764
+MD5sum: 8de4a3f89ed61a3b554e882333866560
+SHA1: a6a6a17323a21a4548cd3d3265db95742a21a06f
+SHA256: cbbff92422a879481c89f7af6beb66b4834dca25f607dacc4c0b905a3f20f5dc
+
+Package: fr.causette.siri
+Name: Causette, mode Siri
+Version: 1.0
+Architecture: iphoneos-arm
+Section: Tweaks
+Depends: mobilesubstrate, libactivator, firmware (>= 6.0), firmware (<< 7.0)
+Maintainer: Atelier 4S <local@localhost>
+Author: Atelier 4S <local@localhost>
+Depiction: https://fauwzk.github.io/cydia/fiches/fr.causette.siri.html
+Homepage: https://fauwzk.github.io/cydia/
+Description: Parle à Causette avec un appui long sur le bouton principal.
+ Demande l'appli Causette et Activator.
+Filename: ./debs/causette-siri_1.0_iphoneos-arm.deb
+Size: 4862
+MD5sum: 2b9bb0259e5d1ffe9ea8ae3b94fd0708
+SHA1: d784070146d40a6941e41d7500036f9e2c053dc4
+SHA256: 4e3ffcd0e9865d805c553ab106f915128ad8292b97cc37dcd21c0355584b3f64
+
+Package: fr.retromail.vive
+Name: Plume toujours prête
+Version: 1.0
+Architecture: iphoneos-arm
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 6.0), firmware (<< 7.0)
+Maintainer: Atelier 4S <local@localhost>
+Author: Atelier 4S <local@localhost>
+Depiction: https://fauwzk.github.io/cydia/fiches/fr.retromail.vive.html
+Homepage: https://fauwzk.github.io/cydia/
+Description: Garde Plume ouverte pour recevoir les mails, comme Mail.
+ Demande l'appli Plume.
+Filename: ./debs/plume-vive_1.0_iphoneos-arm.deb
+Size: 3314
+MD5sum: 9b9e6edaff9fad7b3397dfa274ccaea4
+SHA1: b8fa24182c955a546958164f9a92cb8c142b097d
+SHA256: f17f08e8471b1eb8931d72c36a63730728fc25991299141f6653bd620435d52d
 
 Package: fr.atelier.widget
-Name: Widgets de mes apps
+Name: Widgets
 Version: 1.1
 Architecture: iphoneos-arm
 Section: Tweaks
 Depends: com.chpwn.weeloader, firmware (>= 6.0), firmware (<< 7.0)
 Maintainer: Atelier 4S <local@localhost>
 Author: Atelier 4S <local@localhost>
+Depiction: https://fauwzk.github.io/cydia/fiches/fr.atelier.widget.html
+Homepage: https://fauwzk.github.io/cydia/
 Description: Météo, essence et radio dans le centre de notifications.
+ Demande WeeLoader et les applis Éclaircie, Plein et Ondes.
 Filename: ./debs/widgets_1.1_iphoneos-arm.deb
-Size: 336614
-MD5sum: 175b5226e4ef269f2a032daa8567ce5d
-SHA1: 1f881902b52a2c30c9d7d9053615a88a0e7c1400
-SHA256: 82231db700ea90eefbd826ab8f8761580a68e2bd549178d3c8c034feec5c6cec
+Size: 336066
+MD5sum: 422859a824436ac7b3399a77fd05f4fa
+SHA1: 218b99e5b7b89e81ee80ff52153b62a8fa6804b3
+SHA256: e962c9a2342e27f6895d2a68c08be47bcb9734c8e6bc604fb680fd45d9ee33e5
+
+Package: fr.atelier.installeur
+Name: Installeur Atelier
+Version: 1.0
+Architecture: iphoneos-arm
+Section: Utilitaires
+Depends: firmware (>= 6.0), firmware (<< 7.0)
+Maintainer: Atelier 4S <local@localhost>
+Author: Atelier 4S <local@localhost>
+Depiction: https://fauwzk.github.io/cydia/fiches/fr.atelier.installeur.html
+Homepage: https://fauwzk.github.io/cydia/
+Description: Installe les applis de cette source. Il vient tout seul avec elles.
+ Demande AppSync, pour les applis sans signature Apple.
+Filename: ./debs/installeur_1.0_iphoneos-arm.deb
+Size: 4002
+MD5sum: fb31c0f45de801ef067cb29f8cbd0d68
+SHA1: 03dff7886979136b1701032635b7128ba0d7e3a1
+SHA256: 1b6a69d2addaaabd0b7b6e92147b2d0d79059286ba8088f87e93bbc3ed44881a
+
+Package: fr.retromail.app
+Name: Plume
+Version: 1.10
+Architecture: iphoneos-arm
+Section: Applis
+Depends: fr.atelier.installeur, firmware (>= 6.0), firmware (<< 7.0)
+Maintainer: Atelier 4S <local@localhost>
+Author: Atelier 4S <local@localhost>
+Depiction: https://fauwzk.github.io/cydia/fiches/fr.retromail.app.html
+Homepage: https://fauwzk.github.io/cydia/
+Description: Tes mails, avec les notifications.
+Filename: ./debs/retromail_1.10_iphoneos-arm.deb
+Size: 476916
+MD5sum: 295a5bc8836772234f75f5d9846aacba
+SHA1: e0dcda67a7260f7a0f22125e619b2dbc10abc211
+SHA256: 9431b48befe317d4c47d9835dc0252d507bf1dd58e6b759d819004c59f3c8577
+
+Package: fr.retroia.chat
+Name: Causette
+Version: 2.0
+Architecture: iphoneos-arm
+Section: Applis
+Depends: fr.atelier.installeur, firmware (>= 6.0), firmware (<< 7.0)
+Maintainer: Atelier 4S <local@localhost>
+Author: Atelier 4S <local@localhost>
+Depiction: https://fauwzk.github.io/cydia/fiches/fr.retroia.chat.html
+Homepage: https://fauwzk.github.io/cydia/
+Description: Un assistant à qui écrire ou parler.
+ Demande ta clé d'accès Mistral, Gemini ou Claude.
+Filename: ./debs/retroia_2.0_iphoneos-arm.deb
+Size: 481568
+MD5sum: 7c8b69ca960883ff1528f38456bc6d1a
+SHA1: f65d0bf9ca0a75f8359ae7d7d4be587b88d6f995
+SHA256: 03e75f4599102ee31258b8fddee15e0a6a9121d76a0297dfd574a7f529b71d72
+
+Package: fr.retromusique.app
+Name: Platine
+Version: 1.9
+Architecture: iphoneos-arm
+Section: Applis
+Depends: fr.atelier.installeur, firmware (>= 6.0), firmware (<< 7.0)
+Maintainer: Atelier 4S <local@localhost>
+Author: Atelier 4S <local@localhost>
+Depiction: https://fauwzk.github.io/cydia/fiches/fr.retromusique.app.html
+Homepage: https://fauwzk.github.io/cydia/
+Description: La musique de ton serveur Jellyfin, comme dans l'appli Musique.
+ Demande un serveur Jellyfin.
+Filename: ./debs/retromusique_1.9_iphoneos-arm.deb
+Size: 141670
+MD5sum: 68774b4ec285f39a5a2bcbb988465263
+SHA1: ca03f91bad2cdf8a7ca90464d6ce415ffec3918a
+SHA256: 9eac106cba3d734e796f395556c8c548f6f94b01703e58e0aa1cf463bfcc2739
+
+Package: fr.seance.app
+Name: Séance
+Version: 1.3
+Architecture: iphoneos-arm
+Section: Applis
+Depends: fr.atelier.installeur, firmware (>= 6.0), firmware (<< 7.0)
+Maintainer: Atelier 4S <local@localhost>
+Author: Atelier 4S <local@localhost>
+Depiction: https://fauwzk.github.io/cydia/fiches/fr.seance.app.html
+Homepage: https://fauwzk.github.io/cydia/
+Description: Les films et les séries de ton serveur Jellyfin.
+ Demande un serveur Jellyfin.
+Filename: ./debs/seance_1.3_iphoneos-arm.deb
+Size: 90974
+MD5sum: 4fa4f582545cd0ff10b6a6caf5e19050
+SHA1: 536d0156f85305dbec67c481a034e73e849fb362
+SHA256: 4458aa797990d45f58fc6a04521797ca7f262f17544ec2f9e04e8216c1da1035
+
+Package: fr.balado.app
+Name: Balado
+Version: 1.2
+Architecture: iphoneos-arm
+Section: Applis
+Depends: fr.atelier.installeur, firmware (>= 6.0), firmware (<< 7.0)
+Maintainer: Atelier 4S <local@localhost>
+Author: Atelier 4S <local@localhost>
+Depiction: https://fauwzk.github.io/cydia/fiches/fr.balado.app.html
+Homepage: https://fauwzk.github.io/cydia/
+Description: Les podcasts de ton serveur Audiobookshelf.
+ Demande un serveur Audiobookshelf.
+Filename: ./debs/balado_1.2_iphoneos-arm.deb
+Size: 413700
+MD5sum: 4486bbe9db62afe204c1920e391fc7a6
+SHA1: 7406a9432eb9c6671840c7602bcd11fc268b99d5
+SHA256: eb0dc6e6146f992e712e583cbf6755aeb4b2a3c2ca63c5769716ea4699d0fd6c
+
+Package: fr.ondes.app
+Name: Ondes
+Version: 1.4
+Architecture: iphoneos-arm
+Section: Applis
+Depends: fr.atelier.installeur, firmware (>= 6.0), firmware (<< 7.0)
+Maintainer: Atelier 4S <local@localhost>
+Author: Atelier 4S <local@localhost>
+Depiction: https://fauwzk.github.io/cydia/fiches/fr.ondes.app.html
+Homepage: https://fauwzk.github.io/cydia/
+Description: Les radios du monde entier.
+Filename: ./debs/ondes_1.4_iphoneos-arm.deb
+Size: 73058
+MD5sum: 91d5ca4220f7910873fbda9dbcc2b4cb
+SHA1: 0c128249bfb6dc57e6cf337f6f1abddd37f8172f
+SHA256: ed7383fa9ea5446a83058b9b46a1f321ff17ad32559d69afa76ef4916b3371a6
+
+Package: fr.cap.app
+Name: Cap
+Version: 1.5
+Architecture: iphoneos-arm
+Section: Applis
+Depends: fr.atelier.installeur, firmware (>= 6.0), firmware (<< 7.0)
+Maintainer: Atelier 4S <local@localhost>
+Author: Atelier 4S <local@localhost>
+Depiction: https://fauwzk.github.io/cydia/fiches/fr.cap.app.html
+Homepage: https://fauwzk.github.io/cydia/
+Description: Un GPS avec un tableau de bord.
+Filename: ./debs/cap_1.5_iphoneos-arm.deb
+Size: 484746
+MD5sum: 46509f9f890c733f2cb068e392ce6991
+SHA1: 7ee119834180602bfc110e4e42a83fc62817a5b8
+SHA256: 2481347f8b3f2c0c1ee087f0504e60a362f6ac21359dd91f90957c59f96bb85c
+
+Package: fr.quai.app
+Name: Quai
+Version: 1.2
+Architecture: iphoneos-arm
+Section: Applis
+Depends: fr.atelier.installeur, firmware (>= 6.0), firmware (<< 7.0)
+Maintainer: Atelier 4S <local@localhost>
+Author: Atelier 4S <local@localhost>
+Depiction: https://fauwzk.github.io/cydia/fiches/fr.quai.app.html
+Homepage: https://fauwzk.github.io/cydia/
+Description: Les prochains trains et RER.
+Filename: ./debs/quai_1.2_iphoneos-arm.deb
+Size: 397790
+MD5sum: 336f764a6f5c9f2e42850078aedc8bba
+SHA1: ddf35f4a8cd1e750d3ed4cef44e5519ba74763b0
+SHA256: 838bd017b0920fd70335888780ffe78bfe516c4786eec11cdb631d1fd525388e
+
+Package: fr.plein.app
+Name: Plein
+Version: 1.1
+Architecture: iphoneos-arm
+Section: Applis
+Depends: fr.atelier.installeur, firmware (>= 6.0), firmware (<< 7.0)
+Maintainer: Atelier 4S <local@localhost>
+Author: Atelier 4S <local@localhost>
+Depiction: https://fauwzk.github.io/cydia/fiches/fr.plein.app.html
+Homepage: https://fauwzk.github.io/cydia/
+Description: Le prix du carburant autour de toi, en France.
+Filename: ./debs/plein_1.1_iphoneos-arm.deb
+Size: 373362
+MD5sum: 5776402f829e5269ed49fa3f33e16c7d
+SHA1: 7dc17cc844d5c8db7e3a6026d3cf577596bdd24d
+SHA256: 8beb50430fe4fcae53b18e58dbdb61fb3e2f496e9d4cbd6de1775d6b0b5c04d6
+
+Package: fr.eclaircie.app
+Name: Éclaircie
+Version: 1.1
+Architecture: iphoneos-arm
+Section: Applis
+Depends: fr.atelier.installeur, firmware (>= 6.0), firmware (<< 7.0)
+Maintainer: Atelier 4S <local@localhost>
+Author: Atelier 4S <local@localhost>
+Depiction: https://fauwzk.github.io/cydia/fiches/fr.eclaircie.app.html
+Homepage: https://fauwzk.github.io/cydia/
+Description: La météo, dans le style d'iOS 6.
+Filename: ./debs/eclaircie_1.1_iphoneos-arm.deb
+Size: 379094
+MD5sum: 1dffc90c2baa1c2cd43ba5517370c88a
+SHA1: 986bbf488e250bf367140f2123954414b2ab8a90
+SHA256: 81d32d0c9102379dae31f68eb886bec1db20f10dec2fe7010ddaaf3f5a61c220
+
+Package: fr.gazette.app
+Name: Gazette
+Version: 1.1
+Architecture: iphoneos-arm
+Section: Applis
+Depends: fr.atelier.installeur, firmware (>= 6.0), firmware (<< 7.0)
+Maintainer: Atelier 4S <local@localhost>
+Author: Atelier 4S <local@localhost>
+Depiction: https://fauwzk.github.io/cydia/fiches/fr.gazette.app.html
+Homepage: https://fauwzk.github.io/cydia/
+Description: Tes sites d'actualités, en pages de journal.
+Filename: ./debs/gazette_1.1_iphoneos-arm.deb
+Size: 401952
+MD5sum: 1e1e25ea94b9e9b702b85475699ebefd
+SHA1: cc0811cdd9ee0b15bb01c5cc5cff7bb4f63712be
+SHA256: abdea54dc791af7407943fa1b4055b01db16cbc967ab7a1527b9f25b41fa0bcf
+
+Package: fr.almanach.app
+Name: Almanach
+Version: 1.0.1
+Architecture: iphoneos-arm
+Section: Applis
+Depends: fr.atelier.installeur, firmware (>= 6.0), firmware (<< 7.0)
+Maintainer: Atelier 4S <local@localhost>
+Author: Atelier 4S <local@localhost>
+Depiction: https://fauwzk.github.io/cydia/fiches/fr.almanach.app.html
+Homepage: https://fauwzk.github.io/cydia/
+Description: Google Agenda, avec les écrans du Calendrier d'iOS 6.
+ Demande un accès Google à créer soi-même.
+Filename: ./debs/almanach_1.0.1_iphoneos-arm.deb
+Size: 426252
+MD5sum: 6f3fec0da81a9bda34e2505b86f78931
+SHA1: f0e731dc09ec06263234840f9c302bb27dc4cf94
+SHA256: dd348814978adad4c4e1781c693726dc4a75f71d7f92319e38a79d0894a67c69
+
+Package: fr.feuillet.app
+Name: Feuillet
+Version: 1.0
+Architecture: iphoneos-arm
+Section: Applis
+Depends: fr.atelier.installeur, firmware (>= 6.0), firmware (<< 7.0)
+Maintainer: Atelier 4S <local@localhost>
+Author: Atelier 4S <local@localhost>
+Depiction: https://fauwzk.github.io/cydia/fiches/fr.feuillet.app.html
+Homepage: https://fauwzk.github.io/cydia/
+Description: Tes documents Google Docs, à lire et à modifier.
+ Demande un accès Google à créer soi-même.
+Filename: ./debs/feuillet_1.0_iphoneos-arm.deb
+Size: 399036
+MD5sum: a710a7dc551fd9b535b9bd31ebc86ae6
+SHA1: 17f4ae57dfd7978fdd2ce0a8a859e4a38e68a8e8
+SHA256: fbaf9c98165520f49dbf4798bcd1d9afdd7faa5479a1fad7d7e1baa67aacc095
+
+Package: fr.coffre.app
+Name: Coffre
+Version: 1.0
+Architecture: iphoneos-arm
+Section: Applis
+Depends: fr.atelier.installeur, firmware (>= 6.0), firmware (<< 7.0)
+Maintainer: Atelier 4S <local@localhost>
+Author: Atelier 4S <local@localhost>
+Depiction: https://fauwzk.github.io/cydia/fiches/fr.coffre.app.html
+Homepage: https://fauwzk.github.io/cydia/
+Description: Tes mots de passe Bitwarden ou Vaultwarden.
+ Demande un compte Bitwarden ou Vaultwarden.
+Filename: ./debs/coffre_1.0_iphoneos-arm.deb
+Size: 438290
+MD5sum: d0e50d1f9f7947c3e8f345b6601dc756
+SHA1: 8d6ed8bb163acc793915d1c0b87efbb4843334e8
+SHA256: fc544987d89e95b003125aad045bb647a3c639062413b6b68170eaf629282350
+
+Package: fr.declic.app
+Name: Déclic
+Version: 1.4
+Architecture: iphoneos-arm
+Section: Applis
+Depends: fr.atelier.installeur, firmware (>= 6.0), firmware (<< 7.0)
+Maintainer: Atelier 4S <local@localhost>
+Author: Atelier 4S <local@localhost>
+Depiction: https://fauwzk.github.io/cydia/fiches/fr.declic.app.html
+Homepage: https://fauwzk.github.io/cydia/
+Description: Un appareil photo rétro.
+Filename: ./debs/declic_1.4_iphoneos-arm.deb
+Size: 123464
+MD5sum: 8d5a1a71c6d744fb73242a38f31787a7
+SHA1: b36e4050225b831782f16b36d82fdc86289413ba
+SHA256: ec961821a5e7082804f66337ceae11b5e47952dcac486d0988d391be8e56ef32
+
+Package: fr.aurore.app
+Name: Aurore
+Version: 1.0
+Architecture: iphoneos-arm
+Section: Applis
+Depends: fr.atelier.installeur, firmware (>= 6.0), firmware (<< 7.0)
+Maintainer: Atelier 4S <local@localhost>
+Author: Atelier 4S <local@localhost>
+Depiction: https://fauwzk.github.io/cydia/fiches/fr.aurore.app.html
+Homepage: https://fauwzk.github.io/cydia/
+Description: Une horloge à volets et un réveil en radio.
+Filename: ./debs/aurore_1.0_iphoneos-arm.deb
+Size: 1602122
+MD5sum: 1d3a2ad17541345a60f9c0d5f44075b9
+SHA1: 29c4abbe720d22ae62ae32e0ad7a6f2bff16b6ea
+SHA256: 3b4b60003ccd22ed3a729f2d18456a4f53f59bd5c0c7d9fd6400322b3c7029ad
+
+Package: fr.relance.app
+Name: Relance
+Version: 1.1
+Architecture: iphoneos-arm
+Section: Applis
+Depends: fr.atelier.installeur, firmware (>= 6.0), firmware (<< 7.0), fr.relance.tweak
+Maintainer: Atelier 4S <local@localhost>
+Author: Atelier 4S <local@localhost>
+Depiction: https://fauwzk.github.io/cydia/fiches/fr.relance.app.html
+Homepage: https://fauwzk.github.io/cydia/
+Description: Relance l'écran d'accueil ou redémarre l'iPhone.
+Filename: ./debs/relance_1.1_iphoneos-arm.deb
+Size: 34972
+MD5sum: 24fd2fb8b30deb7ca1906564bf6e6cf6
+SHA1: b65a41f4648520f4e3948239735fb2ae9aa6424a
+SHA256: 5dea548a2f4d493bbe1a914b291ed6c8380dbead38324dca1dfc1459f594763c
+
+Package: fr.noisette.app
+Name: Goupil
+Version: 1.2
+Architecture: iphoneos-arm
+Section: Jeux
+Depends: fr.atelier.installeur, firmware (>= 6.0), firmware (<< 7.0)
+Maintainer: Atelier 4S <local@localhost>
+Author: Atelier 4S <local@localhost>
+Depiction: https://fauwzk.github.io/cydia/fiches/fr.noisette.app.html
+Homepage: https://fauwzk.github.io/cydia/
+Description: Goupil, un petit renard à élever.
+Filename: ./debs/noisette_1.2_iphoneos-arm.deb
+Size: 117734
+MD5sum: 289ec5c99601db1a86c0d2d98a7ad8a4
+SHA1: 8305411487e8418e67c6fe64dfd385618243971d
+SHA256: 8b901547eea3dbf2a99048b05743fa4c37de11fba37ad23ea484c834eec6733d
+
+Package: fr.dedale.app
+Name: Dédale
+Version: 1.0
+Architecture: iphoneos-arm
+Section: Jeux
+Depends: fr.atelier.installeur, firmware (>= 6.0), firmware (<< 7.0)
+Maintainer: Atelier 4S <local@localhost>
+Author: Atelier 4S <local@localhost>
+Depiction: https://fauwzk.github.io/cydia/fiches/fr.dedale.app.html
+Homepage: https://fauwzk.github.io/cydia/
+Description: Guide une bille d'acier en penchant l'iPhone.
+Filename: ./debs/dedale_1.0_iphoneos-arm.deb
+Size: 122546
+MD5sum: e9394d914873fa6c28950f4c00cfb976
+SHA1: 4341eaf2b61734e2fe9202c4f1937fdc58f14c95
+SHA256: a452fa042c83b80fa28e6c88e88b0d4671abf5ce72d116384cb66c8db784b1af
+
+Package: fr.patience.app
+Name: Solitaire
+Version: 1.0
+Architecture: iphoneos-arm
+Section: Jeux
+Depends: fr.atelier.installeur, firmware (>= 6.0), firmware (<< 7.0)
+Maintainer: Atelier 4S <local@localhost>
+Author: Atelier 4S <local@localhost>
+Depiction: https://fauwzk.github.io/cydia/fiches/fr.patience.app.html
+Homepage: https://fauwzk.github.io/cydia/
+Description: Le solitaire classique, sur un tapis de feutre.
+Filename: ./debs/patience_1.0_iphoneos-arm.deb
+Size: 135044
+MD5sum: 0d223f9da39d866f6baad068a0324f0c
+SHA1: 754a610486b0774f123c350eddfe96a49c1f1653
+SHA256: fddef57765806b670a7fac22651d2be06fdca7f30e9e4d3ae195314a5a1d50df
+
+Package: fr.vingtetun.app
+Name: Blackjack
+Version: 1.0
+Architecture: iphoneos-arm
+Section: Jeux
+Depends: fr.atelier.installeur, firmware (>= 6.0), firmware (<< 7.0)
+Maintainer: Atelier 4S <local@localhost>
+Author: Atelier 4S <local@localhost>
+Depiction: https://fauwzk.github.io/cydia/fiches/fr.vingtetun.app.html
+Homepage: https://fauwzk.github.io/cydia/
+Description: Le blackjack, avec des jetons pour rire.
+Filename: ./debs/vingtetun_1.0_iphoneos-arm.deb
+Size: 136756
+MD5sum: e8df4521d6be3eea5ecf0f73d49c6f3b
+SHA1: 07b2d89f4810327810802c361c2f2be2df1e7c95
+SHA256: b9eb6b381e74461d162d1b1422c9fcb33b08fdcb41864a58959b473ecdf592ee
+
+Package: fr.tacots.app
+Name: Tacots
+Version: 2.0
+Architecture: iphoneos-arm
+Section: Jeux
+Depends: fr.atelier.installeur, firmware (>= 6.0), firmware (<< 7.0)
+Maintainer: Atelier 4S <local@localhost>
+Author: Atelier 4S <local@localhost>
+Depiction: https://fauwzk.github.io/cydia/fiches/fr.tacots.app.html
+Homepage: https://fauwzk.github.io/cydia/
+Description: Des courses de petites voitures, façon arcade.
+Filename: ./debs/tacots_2.0_iphoneos-arm.deb
+Size: 373692
+MD5sum: 9e9314d6e2c61198dfab434b25ef9a9d
+SHA1: beb953a375f30324907f5bddb6a5834ddfe13996
+SHA256: 52b077265b6bc2d285e90c0ca5d26c487c8f52bf088feb472777bd433435d0cf
+
+Package: fr.dock.cinq
+Name: Dock Cinq
+Version: 2.1
+Architecture: iphoneos-arm
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 6.0), firmware (<< 7.0)
+Maintainer: Atelier 4S <local@localhost>
+Author: Atelier 4S <local@localhost>
+Depiction: https://fauwzk.github.io/cydia/fiches/fr.dock.cinq.html
+Homepage: https://fauwzk.github.io/cydia/
+Description: Un dock arrondi, jusqu'à sept icônes. Ancienne version, sans réglages.
+Filename: ./debs/dock-cinq_2.1_iphoneos-arm.deb
+Size: 7532
+MD5sum: aef29fc8049f30cac1ce75d4c8c5e7f5
+SHA1: e3b277838adb4bc623b0364522d80dc44dd3384c
+SHA256: 98b1bfff0060b056831aa749d25f1ee481c9936acf778a2be2294fc511bd0b39
 
