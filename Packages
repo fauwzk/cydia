@@ -1,6 +1,6 @@
 Package: fr.accueil.tweak
 Name: Accueil
-Version: 1.9.1-1
+Version: 1.9.2-1
 Architecture: iphoneos-arm
 Section: Tweaks
 Depends: mobilesubstrate, firmware (>= 6.0), firmware (<< 7.0)
@@ -10,29 +10,30 @@ Depiction: https://fauwzk.github.io/cydia/fiches/fr.accueil.tweak.html
 Homepage: https://fauwzk.github.io/cydia/
 Icon: file:///Library/Atelier/Icones/atelier.png
 Description: Widgets, bibliothèque d'applis et recherche sur l'écran d'accueil.
-Filename: ./debs/accueil_1.9.1-1_iphoneos-arm.deb
-Size: 411438
-MD5sum: 2dc0ba24bd17ad78dded782b0a3c8f32
-SHA1: cc68aa10816861feaf8c6b6d9b06a00c6c65638f
-SHA256: 2cd7a69d14bfe7485dd7a693bacde201e77aea37f44b7e27bab5fae9e3650ad3
+Filename: ./debs/accueil_1.9.2-1_iphoneos-arm.deb
+Size: 412142
+MD5sum: ee3c1e75f1095146f25fda904124c149
+SHA1: a6e1e1868e8c3e9a7a8e84812f28ae0ea23b6186
+SHA256: 1d1b47fa560658414ebceafbc48d47f24ad30292da7ee4c36e657f852ecaef2d
 
 Package: fr.dock.cinq
 Name: Dock Cinq
-Version: 2.1-1
+Version: 2.3-1
 Architecture: iphoneos-arm
 Section: Tweaks
-Depends: mobilesubstrate, firmware (>= 6.0), firmware (<< 7.0)
+Depends: mobilesubstrate, preferenceloader, firmware (>= 6.0), firmware (<< 7.0)
 Maintainer: Atelier 4S <local@localhost>
 Author: Atelier 4S <local@localhost>
 Depiction: https://fauwzk.github.io/cydia/fiches/fr.dock.cinq.html
 Homepage: https://fauwzk.github.io/cydia/
 Icon: file:///Library/Atelier/Icones/fr.dock.cinq.png
-Description: Un dock arrondi, jusqu'à sept icônes.
-Filename: ./debs/dock-cinq_2.1-1_iphoneos-arm.deb
-Size: 7608
-MD5sum: a27dfb21cd70f95c7582b7b18e328afb
-SHA1: 146baa365aa49db96027c7e7275cfe9abeb9b823
-SHA256: 68d9bb2dd5a0c40ab5f6e9a43862f8378f0a33516e128b18818fa98f0ecd60e4
+Description: Un dock à ton goût : thèmes, dispositions et jusqu'à sept icônes.
+ Demande PreferenceLoader.
+Filename: ./debs/dock-cinq_2.3-1_iphoneos-arm.deb
+Size: 16110
+MD5sum: 85c0a2e16c195b7083f507fea1dd3969
+SHA1: 14fca6936eb4a4383d167894b1880351152b25e0
+SHA256: e054466d042628027fcbb60aa1ae968ffa0ef14ccfca7b41b45ee7c9e5a1a7be
 
 Package: fr.multitache.toutfermer
 Name: Tout Fermer
@@ -48,9 +49,9 @@ Icon: file:///Library/Atelier/Icones/atelier.png
 Description: Un bouton pour tout fermer et la luminosité dans le multitâche.
 Filename: ./debs/tout-fermer_1.1-1_iphoneos-arm.deb
 Size: 11268
-MD5sum: 061c6051f0dc1d6664a5b289d7dbd702
-SHA1: 65934498d20137bfe23c8c53cf92c4f1bbf70212
-SHA256: d76b05d9f7d0151aad3e352fa5e22d865ccddfc0aa67041c755f6c3e54cae3be
+MD5sum: 0acda300cfac409ccd64eb11ac4aa01f
+SHA1: 2ecd3eec23a0ae5128f0d08987f8d51ecd27f763
+SHA256: 0049043224a112ef1f944cc412af6f3bdf7a8e388db26b9005dd7c76f3f6877d
 
 Package: fr.bouclier.pubs
 Name: Bouclier
@@ -66,9 +67,9 @@ Icon: file:///Library/Atelier/Icones/fr.bouclier.pubs.png
 Description: Bloque les publicités et les pisteurs dans toutes les applis.
 Filename: ./debs/bouclier_1.1_iphoneos-arm.deb
 Size: 406596
-MD5sum: ecdf6d96ba2f2284fb937f29170d9fbe
-SHA1: c266cd4e46fb1d63fac7bb1bf46b3299266a4edc
-SHA256: 358012c755da37cd3deca82d6bb30adae45f723eeeaaa25cb732f59c50b451fd
+MD5sum: f00adf7384d1abe84357643f7e21d65e
+SHA1: ff7a491ab63c4cd3066cd52ec889dcc4f8e3e6f6
+SHA256: eb378324834031eb6ec214d348780443ab9819bf55b389f1e0c63b99a0a4618b
 
 Package: fr.atelier.pleinecran
 Name: Plein Écran
@@ -83,10 +84,10 @@ Homepage: https://fauwzk.github.io/cydia/
 Icon: file:///Library/Atelier/Icones/atelier.png
 Description: Remet Cydia en plein écran quand il s'affiche dans un coin.
 Filename: ./debs/plein-ecran_1.0-1_iphoneos-arm.deb
-Size: 2778
-MD5sum: 22fd542234cdf2420da3aa0a3d8ed4cc
-SHA1: d7f0230d1877bb329ddb685e553ad6d97cd54b4e
-SHA256: 923b1d9e2817ac9ab655ba3f106bd6b1c6e0adaea9ee8b306c5fb74a7cc8ea0e
+Size: 2776
+MD5sum: 2743cb16d8ca1b230bffe3f96ce46ead
+SHA1: 92b97d6982b672462679eb1bc14fa22a0e9e55b1
+SHA256: 5506afd9287ce1839760d4a3f2d28b38ff57c754f3c23b569264a3ad2aa24b15
 
 Package: fr.atelier.miroir
 Name: Miroir
@@ -103,9 +104,9 @@ Description: Envoie l'écran et le son de l'iPhone au PC, par le câble USB.
  Demande la fenêtre Miroir sur le PC.
 Filename: ./debs/miroir_1.0-1_iphoneos-arm.deb
 Size: 10288
-MD5sum: ef19c8462d8c8b6de15f7d410a927004
-SHA1: 9fc7bb4ad2ef1eacf24585227f5efa57596cd5cc
-SHA256: e940704803dfc01079cb3e9aa0d17f4039521fbb092c690a4b0348dda3953cd2
+MD5sum: c6168202c062cdcc430f9bda415f5674
+SHA1: a2e4c8b23a5c3f73e57a39f3bb248c43813898a1
+SHA256: 2752999d7f78c8c757180ecdb45d1cd6d5ec303d5b916146b73b1694d8272f49
 
 Package: fr.relance.tweak
 Name: Relance (tweak)
@@ -121,10 +122,10 @@ Icon: file:///Library/Atelier/Icones/fr.relance.tweak.png
 Description: Le moteur de l'appli Relance.
  Demande l'appli Relance.
 Filename: ./debs/relance_1.0-1_iphoneos-arm.deb
-Size: 2976
-MD5sum: c4c56e1f20064d3d34ecb66c407b31e7
-SHA1: 256d8a220711231c80b9bb967388c24b7a5a8f5c
-SHA256: 4ac2dc7e9f4f62e94102eb6498dfb23fe610352e6966c47d08b2a33ae99fe663
+Size: 2968
+MD5sum: 7c5bd58475ce86c43da66324afc16300
+SHA1: 806d0f885acd0780868c5fafed18cfd173017db6
+SHA256: bcfef21e99a7593c61c181030330f37653b4f6fb077a8fbd6ffc9c8df50fa071
 
 Package: fr.cap.musique
 Name: Cap Musique
@@ -141,9 +142,9 @@ Description: Affiche la musique en cours dans le tableau de bord de Cap.
  Demande l'appli Cap.
 Filename: ./debs/cap-musique_1.0-1_iphoneos-arm.deb
 Size: 6860
-MD5sum: ce3dba442fb90e356f3b70c49123ef13
-SHA1: 7c0d99d087c071e6d6ff46cf097ce581d3edb89d
-SHA256: b937aa60229b0aa2baa03d40ed6f9a669a98ea940c86562a16ea37fbb5266bc0
+MD5sum: eb5f3ef24bff214b0e88d46878cae132
+SHA1: 3be2f99c0b78895b0978f0ee95f16b901aa5bc51
+SHA256: ffde08d05ba01c38900824031496158eec13ab990912e6bc2d5fe5ee7ca1c024
 
 Package: fr.causette.siri
 Name: Causette, mode Siri
@@ -160,13 +161,13 @@ Description: Parle à Causette avec un appui long sur le bouton principal.
  Demande l'appli Causette et Activator.
 Filename: ./debs/causette-siri_1.0-1_iphoneos-arm.deb
 Size: 5022
-MD5sum: 802c07e6bda62351288e888043fbdb1a
-SHA1: 8ebc1a5782497ec7c8d91dabddc52a4f157b0afd
-SHA256: 0b277b37e2f18ac2dddf43468d150721b3c52c32700f924260f322da886675fa
+MD5sum: d0b57cb72635953e257ff5e06bd723ea
+SHA1: 53b39b46a0698d5540914d6d1be8412bb4b8bfe2
+SHA256: 1f3c8d03c7a78f509694ae57a5715a8dc2bd1527679bf3af96975c4504def92b
 
 Package: fr.retromail.vive
 Name: Plume toujours prête
-Version: 1.0-1
+Version: 1.1-1
 Architecture: iphoneos-arm
 Section: Tweaks
 Depends: mobilesubstrate, firmware (>= 6.0), firmware (<< 7.0)
@@ -177,11 +178,11 @@ Homepage: https://fauwzk.github.io/cydia/
 Icon: file:///Library/Atelier/Icones/fr.retromail.vive.png
 Description: Garde Plume ouverte pour recevoir les mails, comme Mail.
  Demande l'appli Plume.
-Filename: ./debs/plume-vive_1.0-1_iphoneos-arm.deb
-Size: 3476
-MD5sum: e02378850aad53a9f2300398614da085
-SHA1: 38cc9d2e3bfeda62f2f95a01cb1029ed446feb6e
-SHA256: 8300572f36a1621f1cf1542b5b0d36d99c1b77a9c03caa8dfe28d6897982ae59
+Filename: ./debs/plume-vive_1.1-1_iphoneos-arm.deb
+Size: 4002
+MD5sum: 7464692b60698c7f07c51094373dca88
+SHA1: 291b0aa0fd9554bc83c7b4debcaf2fc1704c185f
+SHA256: 28c7512c30a2c599f0dfb409f2c54995bd4d6ca62308bbff17cfb736b7e333f4
 
 Package: fr.atelier.widget
 Name: Widgets
@@ -198,9 +199,9 @@ Description: Météo, essence et radio dans le centre de notifications.
  Demande WeeLoader et les applis Éclaircie, Plein et Ondes.
 Filename: ./debs/widgets_1.1-1_iphoneos-arm.deb
 Size: 336230
-MD5sum: 664dfd8029960432b694b0e684ef4e2e
-SHA1: bc85251caa7766c3980795a3a60201f0cfbea8fd
-SHA256: 7b9c2bd4599404edd0b478ecc730e229083e64ca47590ab6dc338f4c97edf12e
+MD5sum: 714707fa88734033374d9e2dff1009b0
+SHA1: 2463f9953675947e49a0ab35a0a962cc67c387f6
+SHA256: 6d716a1c6d25eb2cc22dc93658f096bad1ea1fd523bfca2939dd4edcfe96c7e8
 
 Package: fr.atelier.installeur
 Name: Installeur Atelier
@@ -216,10 +217,10 @@ Icon: file:///Library/Atelier/Icones/atelier.png
 Description: Installe les applis de cette source et apporte leurs icônes dans Cydia. Il vient tout seul avec elles.
  Demande AppSync, pour les applis sans signature Apple.
 Filename: ./debs/installeur_1.1_iphoneos-arm.deb
-Size: 180294
-MD5sum: 4c57584eb85858719c86792ab9a9591c
-SHA1: 8b828b08b2b717d038c5409a1b362a48e4e94e6b
-SHA256: 6c8f794ad599b89fe5c2f8ce5f4164e293a70f042b2256b35e9096b200b72042
+Size: 180298
+MD5sum: 7b499d280f2b28b5f9ddd644db483f97
+SHA1: a55c22aa68814ebbb1b19d6bf60e2544446d5859
+SHA256: c71b212af6ccc4a24440338d6b1d1cb43cb354ccf38592fb7821ad1d5d33ad4d
 
 Package: fr.retromail.app
 Name: Plume
@@ -235,9 +236,9 @@ Icon: file:///Library/Atelier/Icones/fr.retromail.app.png
 Description: Tes mails, avec les notifications.
 Filename: ./debs/retromail_1.10_iphoneos-arm.deb
 Size: 476936
-MD5sum: f0a1d65d1c7dd363da996559952802fa
-SHA1: 2d99c54066c6240ec6c019c331dcd9babd3639a3
-SHA256: 5ebcbc8b0cf9b48f7a4489862456ea93a646d2ad4475426865cf8c2618de345d
+MD5sum: 2cbf3629230347e3cbba95362f9cacfd
+SHA1: 01276b85a948349810048ed689b5f8b9a6c53f3e
+SHA256: da224d70823e5efc38af39350d183354ae27acb1a5b26d8c9431097440a781fd
 
 Package: fr.retroia.chat
 Name: Causette
@@ -254,9 +255,9 @@ Description: Un assistant à qui écrire ou parler.
  Demande ta clé d'accès Mistral, Gemini ou Claude.
 Filename: ./debs/retroia_2.0_iphoneos-arm.deb
 Size: 481592
-MD5sum: 03db4175122c65b08964ce5ab1422575
-SHA1: 7435c75e9c1ce8feca6bb299376d0d85423046a1
-SHA256: 14872842485e086976323a56d4e22781a210c9474b27be46eda7ac7c8617c9c3
+MD5sum: cb74d8e99a42c7e3a91139cf98018a63
+SHA1: 3c0ec58a0603364433f96a5e091751216bf5cfcc
+SHA256: 344e1677260730586d2e0656c4002b8de24abc679eaebd3fbb9dd5d88e3847ca
 
 Package: fr.retromusique.app
 Name: Platine
@@ -273,9 +274,9 @@ Description: La musique de ton serveur Jellyfin, comme dans l'appli Musique.
  Demande un serveur Jellyfin.
 Filename: ./debs/retromusique_1.9_iphoneos-arm.deb
 Size: 141698
-MD5sum: 71c79cdcb0627b2d47ffe7303f6793f9
-SHA1: 18accaa92b3c933eceed934bb303e03d477b4e8c
-SHA256: bae43812ec3c80c888432e805ccbd17928440a8ec0aa2756f4b6d17d1f8f0db0
+MD5sum: c01b730b36da77d45d1800e102c48ec1
+SHA1: 94cd140ee3617d77f62d81fda46085dc111eac7d
+SHA256: b830681bcadc328f6d2ee34b3c58dfa27457671ae54fc840238de83c67e2e862
 
 Package: fr.seance.app
 Name: Séance
@@ -292,9 +293,9 @@ Description: Les films et les séries de ton serveur Jellyfin.
  Demande un serveur Jellyfin.
 Filename: ./debs/seance_1.3_iphoneos-arm.deb
 Size: 90996
-MD5sum: 52516fa38866c40412592a16099f2ed6
-SHA1: 78d33cf3888d54ae3ce405ee1d86b8c9beba67d4
-SHA256: 949634c69e990737748744e2c30d93dc67c123dbe84c411d1157f339277905c3
+MD5sum: 4dfe63bea12429f509819b66cdd43f16
+SHA1: 05fac161a4343d7c140d017f55ebaeefb6cde72d
+SHA256: 6d18e1faaed4c4c1096718ed43f33a0438dc8d6ef20083ed77cfe06c2d3978a4
 
 Package: fr.balado.app
 Name: Balado
@@ -310,10 +311,10 @@ Icon: file:///Library/Atelier/Icones/fr.balado.app.png
 Description: Les podcasts de ton serveur Audiobookshelf.
  Demande un serveur Audiobookshelf.
 Filename: ./debs/balado_1.2_iphoneos-arm.deb
-Size: 413724
-MD5sum: c5173e2bb41eaaadc6fff4052ca96744
-SHA1: c81003e57921c60c8a9074e02a07b7f214a2d046
-SHA256: c31eb6a29bea018ba8812986bb845fe392b0d08744f39af729ecaa74a2bb9061
+Size: 413722
+MD5sum: 96c8e87dce0776518e928e0670b16e47
+SHA1: b9d436c5b249dc710b55dc4846c8abcab2df7114
+SHA256: 9122febd20da8546d9ae71fcee18f544d76049974f2ba57a5620b191b2020f9b
 
 Package: fr.ondes.app
 Name: Ondes
@@ -329,9 +330,9 @@ Icon: file:///Library/Atelier/Icones/fr.ondes.app.png
 Description: Les radios du monde entier.
 Filename: ./debs/ondes_1.4_iphoneos-arm.deb
 Size: 73080
-MD5sum: ad213ea665b3fa624784a572c3c10d68
-SHA1: 602e5c2ceea0e36cb8cd17504bae2334d01a9bb2
-SHA256: dc3eeb6bed5f86d41492bba4592b42258bb49e7cc6cbcad47c9b40c8c4d78560
+MD5sum: b652d5a5ed3567d998670e85e0cc8ff4
+SHA1: 768c2788f5c65a1cb670482ca1ce4ca23e75301a
+SHA256: 5833f8e9fe003acc84ba77d40374f30cf4a0e91e5683ab435ffe130bf58185d4
 
 Package: fr.cap.app
 Name: Cap
@@ -346,10 +347,10 @@ Homepage: https://fauwzk.github.io/cydia/
 Icon: file:///Library/Atelier/Icones/fr.cap.app.png
 Description: Un GPS avec un tableau de bord.
 Filename: ./debs/cap_1.5_iphoneos-arm.deb
-Size: 484770
-MD5sum: 0ad8976651df2bf45b3dad0c8d0ca8b7
-SHA1: 8b0adcf8340603ac14c61454553a33c1ce3009f8
-SHA256: 7d9fb965e6ab60580e44f4fedfc882c8f99a1ae4355a01584ae7291bafc15133
+Size: 484768
+MD5sum: 6048836fb1396a9d7510b307402074e0
+SHA1: 1d9ba0c79608aa04b73d7656c83b03c482aad168
+SHA256: d8ccecabfd15b46b75fc1b1b6877e3493032a92f1a8421bf1e8a18b0c369e179
 
 Package: fr.quai.app
 Name: Quai
@@ -364,10 +365,10 @@ Homepage: https://fauwzk.github.io/cydia/
 Icon: file:///Library/Atelier/Icones/fr.quai.app.png
 Description: Les prochains trains et RER.
 Filename: ./debs/quai_1.2_iphoneos-arm.deb
-Size: 397814
-MD5sum: 59aa92c970e8cb2271c25a43b68903db
-SHA1: b714b6df985db058c6c39e3f39c8d1b5a2ede13d
-SHA256: b13c161983c9a03b8c99eb87ae97f7bd289cbb5824cb5c32c7862cbcfe101476
+Size: 397818
+MD5sum: 20c250c46560ea2897df9c5c4cda8c8e
+SHA1: 4ce72761724b87c0137e8b28aabc0d2133e3a4a2
+SHA256: f7a62f0b66a97749d0938ee2591cb477763e0fea5548f5d19844ce9d98bb3523
 
 Package: fr.plein.app
 Name: Plein
@@ -382,10 +383,10 @@ Homepage: https://fauwzk.github.io/cydia/
 Icon: file:///Library/Atelier/Icones/fr.plein.app.png
 Description: Le prix du carburant autour de toi, en France.
 Filename: ./debs/plein_1.1_iphoneos-arm.deb
-Size: 373384
-MD5sum: b1c1182ed1315db9024620e8ed32b4db
-SHA1: c7318e2dafcca8ecea7e65280f4b7c1a12e7146d
-SHA256: c6350838563258e2171e028ba9e1733a32b15672ad727df23075584b57d6d321
+Size: 373386
+MD5sum: 4525defa85f5989677673d6122743468
+SHA1: 7ce340f632068f220dcb27b32faa15cc453b55b0
+SHA256: 076f2c3b1549e6a5fdb77c32a396560e15af908148a40af45dac59ed65119abf
 
 Package: fr.eclaircie.app
 Name: Éclaircie
@@ -401,9 +402,9 @@ Icon: file:///Library/Atelier/Icones/fr.eclaircie.app.png
 Description: La météo, dans le style d'iOS 6.
 Filename: ./debs/eclaircie_1.1_iphoneos-arm.deb
 Size: 379118
-MD5sum: ef6c12960f0d81246b1550fc2a1c729c
-SHA1: 9df00a137987e7353b54cb9a7d13c7791e647a8d
-SHA256: b5d564b9dfe497715e4c3ac4c1b6daf6c3e07ed670112e2f8924bd64e0c79eb1
+MD5sum: 7b1ed2f1ef85f15d374716e7cdbe4585
+SHA1: 7aeb1d266f07d2cfb01912300b32199e5455a522
+SHA256: a5840bf2b8dd5af67c2b761f2878fabb9ec622fda41dde7bf4ae05b54da00227
 
 Package: fr.gazette.app
 Name: Gazette
@@ -419,9 +420,9 @@ Icon: file:///Library/Atelier/Icones/fr.gazette.app.png
 Description: Tes sites d'actualités, en pages de journal.
 Filename: ./debs/gazette_1.1_iphoneos-arm.deb
 Size: 401976
-MD5sum: 2b6d2c8f96a03b3870cdfc3ecaa79eb9
-SHA1: 2cca4df8c6a4c8426fcaca9e43267519f304231c
-SHA256: 8264c928582264d9316b077aa402c228c3b6d28a48561b659f98efbda3d73d7f
+MD5sum: 454d823fd983e631b2ce9bf14c7d7d69
+SHA1: 19700aa6fc3fac7cd3a24b5e6beaa2b6f6848f4b
+SHA256: 839ebd0771b9d0e175677ca3effa6b78848bf74d5085b3c728c4faa41c455daf
 
 Package: fr.almanach.app
 Name: Almanach
@@ -438,9 +439,9 @@ Description: Google Agenda, avec les écrans du Calendrier d'iOS 6.
  Demande un accès Google à créer soi-même.
 Filename: ./debs/almanach_1.0.1_iphoneos-arm.deb
 Size: 426276
-MD5sum: 16cc0a48a332a5761926c3e58f6ddfb1
-SHA1: 687e99e3c6fda29e65d464f362a6cce01694c352
-SHA256: a6e7bf7b988cc26616070f9fb18cbea0bd9cb3781cab204dbe6f781bd925af9b
+MD5sum: 6f991976685754df7e42dc2b1383c5e1
+SHA1: 7bed59fdfc919e08b79c2f15397c27a41b439dfe
+SHA256: 7508b16aa5ca10a853792ffcb1630cb014b26a98f1e809707c4fb1b49a9b56c0
 
 Package: fr.feuillet.app
 Name: Feuillet
@@ -457,9 +458,9 @@ Description: Tes documents Google Docs, à lire et à modifier.
  Demande un accès Google à créer soi-même.
 Filename: ./debs/feuillet_1.0_iphoneos-arm.deb
 Size: 399058
-MD5sum: b300d08a359cc08d29c2408534d47812
-SHA1: 4aa42966f93ca6335e7123007013c3b4af2e4452
-SHA256: 07f6be1c5b02e4bf4d43d2e1a92f89cdbd904e34ea8e9658aa6fe6d6054bc4d6
+MD5sum: 4d7e840671754c2f6dd9bcba94d831be
+SHA1: 0f3c1ccb07ea72380f7d3ce0b24c31c5d30fd228
+SHA256: 86100208b4715fa388f3635a77e868fe53b501f6d2539d39f40dabd322d30e00
 
 Package: fr.coffre.app
 Name: Coffre
@@ -476,9 +477,9 @@ Description: Tes mots de passe Bitwarden ou Vaultwarden.
  Demande un compte Bitwarden ou Vaultwarden.
 Filename: ./debs/coffre_1.0_iphoneos-arm.deb
 Size: 438316
-MD5sum: 56349c2675f9dcc27bfaecb6c85b5554
-SHA1: ad00aab28c3db2cf356afa245fd593549fcb1d9a
-SHA256: e03dc48d0dd88d8d01ad857f1d952763dac2c42c0cdd2dd787b8978d2ed7d449
+MD5sum: 554cc15b90820b49e8d5282f9c270126
+SHA1: a32d5a5a41fd307c842769273ff9f0d86c909704
+SHA256: 8672ca12cfc52c5d84f8b43ce400feeccb4fc72b72de4678fc3fed0dc9b45b9b
 
 Package: fr.declic.app
 Name: Déclic
@@ -494,9 +495,9 @@ Icon: file:///Library/Atelier/Icones/fr.declic.app.png
 Description: Un appareil photo rétro.
 Filename: ./debs/declic_1.4_iphoneos-arm.deb
 Size: 123490
-MD5sum: dbeaee3eff15a59daafff033a4c8769e
-SHA1: 40dae1a727fa988fe05f7fb293f0f9abaaa64183
-SHA256: b8ebbddd749c6d5c48ff7119fb7b1d38a4cd3a42a0607e8b9dfeb6ca866246ca
+MD5sum: 4a16e520ec5817e91a4a0ff692509540
+SHA1: c56cc46085b6e3e1dbfa26b0fd5eaf73112f4dd0
+SHA256: 59e329a60a8a928c3a62eec9931ff3f22fef5d3f8079ae431b61eb31dae06a1c
 
 Package: fr.aurore.app
 Name: Aurore
@@ -512,13 +513,13 @@ Icon: file:///Library/Atelier/Icones/fr.aurore.app.png
 Description: Une horloge à volets et un réveil en radio.
 Filename: ./debs/aurore_1.0_iphoneos-arm.deb
 Size: 1602146
-MD5sum: 55fb58d833eb8a6488a6e5dd52c3ae01
-SHA1: 642684013719a1d7359e9366a0bd4a136bd519fb
-SHA256: f34c855b03f073d9014dffd9cb8919953b21b1ca3beda025729a934357dcaa8d
+MD5sum: 42795c5846df05cc42635e1e176557b6
+SHA1: 54364b94b9650fd26900f1c78e4d12cba20b2c19
+SHA256: da7166aafb5071bf1acfc22f2bf8f03e764978b51b522dd6cad685a97f8e6926
 
 Package: fr.relance.app
 Name: Relance
-Version: 1.1
+Version: 1.2
 Architecture: iphoneos-arm
 Section: Applis
 Depends: fr.atelier.installeur, firmware (>= 6.0), firmware (<< 7.0), fr.relance.tweak
@@ -528,11 +529,11 @@ Depiction: https://fauwzk.github.io/cydia/fiches/fr.relance.app.html
 Homepage: https://fauwzk.github.io/cydia/
 Icon: file:///Library/Atelier/Icones/fr.relance.app.png
 Description: Relance l'écran d'accueil ou redémarre l'iPhone.
-Filename: ./debs/relance_1.1_iphoneos-arm.deb
-Size: 34994
-MD5sum: a8cf3268986b148590c9e372f61e0fc7
-SHA1: 263ae6050e5f14b396c9f45b4de2c028e0af71c3
-SHA256: 268bed58586562ed01aa29c4fbb143d0dff2205e2ed06d8c7cbdb13af338513f
+Filename: ./debs/relance_1.2_iphoneos-arm.deb
+Size: 34982
+MD5sum: b25d437b9a056892aa94a7fe2ef8cf63
+SHA1: a89dd0689e0c2c017a6d02ec6db3f27a6f6541ca
+SHA256: 9a68270330db9f3b01ddc483a3dd2cdb8eb0d850eeecfa6c0840ee2945d250f9
 
 Package: fr.noisette.app
 Name: Goupil
@@ -548,9 +549,9 @@ Icon: file:///Library/Atelier/Icones/fr.noisette.app.png
 Description: Goupil, un petit renard à élever.
 Filename: ./debs/noisette_1.2_iphoneos-arm.deb
 Size: 117758
-MD5sum: 154f7206a953a1892884241757c09ac9
-SHA1: 166aae357caa10ec3320c5e4adadced4c052b2f1
-SHA256: e03d6bacbebfc8fa666b25bbd5aec037237e81e0d4fef47d1ee6c41fd9e8a798
+MD5sum: 9d9d1732688231ad671209257b4ed108
+SHA1: c3a4227d7217c48e9fe93afdb74d736a34fd97d7
+SHA256: 3aa0600289da232d2311f9e993fdf010b6ea7c1afd9e282aa9b44d048dacf9ff
 
 Package: fr.dedale.app
 Name: Dédale
@@ -565,10 +566,10 @@ Homepage: https://fauwzk.github.io/cydia/
 Icon: file:///Library/Atelier/Icones/fr.dedale.app.png
 Description: Guide une bille d'acier en penchant l'iPhone.
 Filename: ./debs/dedale_1.0_iphoneos-arm.deb
-Size: 122568
-MD5sum: 081d355a6c093f02c41df62b39ed628c
-SHA1: fba7fe3955faa74d2f887b6dd51a0fd4b8193e2e
-SHA256: 0535a95d841adc18a276a5a134c5fc4af5274d215d4ea41b4b1fe1d3ef87dd68
+Size: 122570
+MD5sum: 91849f8e82c7f23a01b84c3262dca807
+SHA1: 785650ca40a620094ecb9f1a6a9d2e7d0edd0047
+SHA256: cdfef1c35beedbfeaa3aa9a44e1d226e27da43b3d62cea69ce0eecd2102beab1
 
 Package: fr.patience.app
 Name: Solitaire
@@ -584,9 +585,9 @@ Icon: file:///Library/Atelier/Icones/fr.patience.app.png
 Description: Le solitaire classique, sur un tapis de feutre.
 Filename: ./debs/patience_1.0_iphoneos-arm.deb
 Size: 135064
-MD5sum: 071678ef8b1d83bd9d39d3bc2a7c93e0
-SHA1: 082001441b7cef88cfa106f1cbc2b96b95f644ec
-SHA256: 537037a432b4b65cbf85a6a3647a1eff9609842b11b43c7d4745a98ee7fefbe1
+MD5sum: 7849f8e3aedde8ab232296b8dbed5f90
+SHA1: f7aa20a67e94383e56560482e648274d8e58f22e
+SHA256: d28faa471d115c6d0f90781532cad2ab6dd53a0c3aa87ad838574a513f2b5a45
 
 Package: fr.vingtetun.app
 Name: Blackjack
@@ -602,9 +603,9 @@ Icon: file:///Library/Atelier/Icones/fr.vingtetun.app.png
 Description: Le blackjack, avec des jetons pour rire.
 Filename: ./debs/vingtetun_1.0_iphoneos-arm.deb
 Size: 136774
-MD5sum: 5826be798da536d1fb773a1e59b27578
-SHA1: aee0f9e2586f6dd954fe0383ab6332bfc5ab2faf
-SHA256: 532ffe9aa6666265eed876573e5eb979e6398ddc92ddd8418ebadc25a6606756
+MD5sum: 286416aacb0485e8d06169d81f643dd5
+SHA1: b29653e7b958e6878cfacc3d3f5f4f4348345157
+SHA256: b547f64a656ce1a96a053f6ba2bf87b716c29eabb0df9c3c7eb7282972b8ea44
 
 Package: fr.tacots.app
 Name: Tacots
@@ -619,8 +620,26 @@ Homepage: https://fauwzk.github.io/cydia/
 Icon: file:///Library/Atelier/Icones/fr.tacots.app.png
 Description: Des courses de petites voitures, façon arcade.
 Filename: ./debs/tacots_2.0_iphoneos-arm.deb
-Size: 373708
-MD5sum: ba58c28f14dcee992da30da15c0a3666
-SHA1: 7fc4214c36091dd08cf2ce62cb4dfa5d748b3f0c
-SHA256: 5e568b57e7f2ab39fd75532be3a6ac675e7c926a1f31e2353a25118b2e8673bf
+Size: 373714
+MD5sum: 2895db148902dc69bf667e84998dfa2f
+SHA1: a64579a60d4165e527fbb86296bf1717537ea727
+SHA256: 84bc6f826001f6b20b6fcb7763a480d5fe9ad81552a2e7ef9e4af19ded44f3d8
+
+Package: fr.dock.cinq
+Name: Dock Cinq
+Version: 2.1-1
+Architecture: iphoneos-arm
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 6.0), firmware (<< 7.0)
+Maintainer: Atelier 4S <local@localhost>
+Author: Atelier 4S <local@localhost>
+Depiction: https://fauwzk.github.io/cydia/fiches/fr.dock.cinq.html
+Homepage: https://fauwzk.github.io/cydia/
+Icon: file:///Library/Atelier/Icones/fr.dock.cinq.png
+Description: Un dock arrondi, jusqu'à sept icônes. Ancienne version, sans réglages.
+Filename: ./debs/dock-cinq_2.1-1_iphoneos-arm.deb
+Size: 7630
+MD5sum: a2c27b3d9d2ba2ca7bec86f388b50703
+SHA1: ca934eaddd650d32ec6e58a9c742e9f8ab8c9430
+SHA256: 84c0ca9bb4b0706698d4e566f922762d61160523dd210ceaf0b15151c85015dd
 

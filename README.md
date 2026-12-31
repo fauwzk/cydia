@@ -47,7 +47,7 @@ https://fauwzk.github.io/cydia/
 | | Nom | Rôle | Il faut aussi |
 |---|---|---|---|
 |  | **Accueil** | Widgets, bibliothèque d'applis et recherche sur l'écran d'accueil. |  |
-| <img src="icones/fr.dock.cinq.png" width="40" alt=""> | **Dock Cinq** | Un dock arrondi, jusqu'à sept icônes. |  |
+| <img src="icones/fr.dock.cinq.png" width="40" alt=""> | **Dock Cinq** | Un dock à ton goût : thèmes, dispositions et jusqu'à sept icônes. | PreferenceLoader |
 |  | **Tout Fermer** | Un bouton pour tout fermer et la luminosité dans le multitâche. |  |
 | <img src="icones/fr.bouclier.pubs.png" width="40" alt=""> | **Bouclier** | Bloque les publicités et les pisteurs dans toutes les applis. |  |
 |  | **Plein Écran** | Remet Cydia en plein écran quand il s'affiche dans un coin. |  |
