@@ -1,0 +1,12 @@
+Origin: Atelier 4S
+Label: Atelier 4S
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm
+Components: main
+Description: Tweaks pour iPhone 4S sous iOS 6
+MD5Sum:
+ b41b42aeb556815c254ade1d37ce3dba 6011 Packages
+ 341c49a116ea339bd9fbf3cb0cd35beb 2203 Packages.bz2
+ 30494a023201c6527cf36d6f3b02a071 2111 Packages.gz

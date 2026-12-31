@@ -1,0 +1,165 @@
+Package: fr.accueil.tweak
+Name: Accueil
+Version: 1.9.1
+Architecture: iphoneos-arm
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 6.0), firmware (<< 7.0)
+Maintainer: Atelier 4S <local@localhost>
+Author: Atelier 4S <local@localhost>
+Description: Bibliotheque d'apps et widgets sur l'ecran d'accueil.
+Filename: ./debs/accueil_1.9.1_iphoneos-arm.deb
+Size: 411046
+MD5sum: 29c06cfd20fc6c1be886b0dc9a4c26c9
+SHA1: 5be1cb99335ef5cb302ca85c8b8b25b99af9c928
+SHA256: df5a7595d68eacae4b536826edb3c32328e6c112d99ed0abc8df93514b59baa3
+
+Package: fr.bouclier.pubs
+Name: Bouclier
+Version: 1.1
+Architecture: iphoneos-arm
+Section: Tweaks
+Depends: bash, coreutils, sed, grep, uikittools, firmware (>= 6.0), firmware (<< 7.0)
+Maintainer: Atelier 4S <local@localhost>
+Author: Atelier 4S <local@localhost>
+Description: Bloque les publicites et les pisteurs dans toutes les apps. Liste de Peter Lowe (pgl.yoyo.org).
+Filename: ./debs/bouclier_1.1_iphoneos-arm.deb
+Size: 406554
+MD5sum: 6dd33150d5149cb1c65a2706873cdcae
+SHA1: 276d0b243dc6c3048759a48e8b1ec48007981dd9
+SHA256: bceae5a62724c93c9a99bef4431a21baf3717d545310b7f8ac165f63bbfaa15b
+
+Package: fr.cap.musique
+Name: Cap Musique
+Version: 1.0
+Architecture: iphoneos-arm
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 6.0), firmware (<< 7.0)
+Maintainer: Atelier 4S <local@localhost>
+Author: Atelier 4S <local@localhost>
+Description: Affiche la musique en cours dans le tableau de bord de Cap.
+Filename: ./debs/cap-musique_1.0_iphoneos-arm.deb
+Size: 6692
+MD5sum: 5a0b735f6e7280c2befb7e9918737679
+SHA1: 27bb4ef69c05e427279857e497a8e6a91d6da2ef
+SHA256: 0f5d80adb34b3f8d4c0c6e78221443633bc3404d398713b0fe57687026392708
+
+Package: fr.causette.siri
+Name: Causette, mode Siri
+Version: 1.0
+Architecture: iphoneos-arm
+Section: Tweaks
+Depends: mobilesubstrate, libactivator, firmware (>= 6.0), firmware (<< 7.0)
+Maintainer: Atelier 4S <local@localhost>
+Author: Atelier 4S <local@localhost>
+Description: Appui long sur Home pour parler à Causette.
+Filename: ./debs/causette-siri_1.0_iphoneos-arm.deb
+Size: 4772
+MD5sum: d914e4343fffb5eb120bfc6cffb9c230
+SHA1: f3163720bd42666cd8c29fde7428c889df2c3bb9
+SHA256: 5e28c0a286301d81e1ec30f8b30cdcfaf02476dca9a76fe25461091535e847ed
+
+Package: fr.dock.cinq
+Name: Dock Cinq
+Version: 2.1
+Architecture: iphoneos-arm
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 6.0), firmware (<< 7.0)
+Maintainer: Atelier 4S <local@localhost>
+Author: Atelier 4S <local@localhost>
+Description: Jusqu a sept icones dans un dock arrondi.
+Filename: ./debs/dock-cinq_2.1_iphoneos-arm.deb
+Size: 7448
+MD5sum: 6fc68047abd8e01393ae7d3d47f396e7
+SHA1: c4bd83f937d6095a3f02a47ce274129114827716
+SHA256: c5a3d6491df7fef3bd8c18f064fa3d5573e8b9a0d839aaf58e2455003090d300
+
+Package: fr.atelier.miroir
+Name: Miroir
+Version: 1.0
+Architecture: iphoneos-arm
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 6.0), firmware (<< 7.0)
+Maintainer: Atelier 4S <local@localhost>
+Author: Atelier 4S <local@localhost>
+Description: Envoie l ecran et le son de l iPhone au PC par le cable USB. Demande la fenetre Miroir sur le PC.
+Filename: ./debs/miroir_1.0_iphoneos-arm.deb
+Size: 10104
+MD5sum: 060ad41c6c73f1309bf8edf53a593d1c
+SHA1: cae01b566fab11b1f53df25da835a9b3c0054cb7
+SHA256: 981bbfe7b817fb6c381c82ef344191b70e58a5061f6e86ed59bdf0c761963183
+
+Package: fr.atelier.pleinecran
+Name: Plein Ecran
+Version: 1.0
+Architecture: iphoneos-arm
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 6.0), firmware (<< 7.0)
+Maintainer: Atelier 4S <local@localhost>
+Author: Atelier 4S <local@localhost>
+Description: Corrige Cydia quand il s affiche dans un coin de l ecran.
+Filename: ./debs/plein-ecran_1.0_iphoneos-arm.deb
+Size: 2556
+MD5sum: 276cc0dbba10bfb03d76c96e896f3f85
+SHA1: 15b7a568e38256f1be04f350a151d9e5da080432
+SHA256: ffbdc1b2e2c40fc31fdb0f77119c3ef783f1f0a27bd60e44b7160c365be34661
+
+Package: fr.retromail.vive
+Name: Plume toujours prête
+Version: 1.0
+Architecture: iphoneos-arm
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 6.0), firmware (<< 7.0)
+Maintainer: Atelier 4S <local@localhost>
+Author: Atelier 4S <local@localhost>
+Description: Relance Plume comme Mail, au démarrage et après une fermeture dans le multitâche.
+Filename: ./debs/plume-vive_1.0_iphoneos-arm.deb
+Size: 3256
+MD5sum: c7f4c789654c0a1d155a573a93feb6ac
+SHA1: 616fecea273a2f3905ef2232d2b6040783dbb317
+SHA256: a2453ef3f7abad13d38fa76d04b681f1cdebfcd0e079a7871c03b1792905a6ad
+
+Package: fr.relance.tweak
+Name: Relance
+Version: 1.0
+Architecture: iphoneos-arm
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 6.0), firmware (<< 7.0)
+Maintainer: Atelier 4S <local@localhost>
+Author: Atelier 4S <local@localhost>
+Description: Respring et redémarrage depuis l'app Relance.
+Filename: ./debs/relance_1.0_iphoneos-arm.deb
+Size: 2826
+MD5sum: fe3c7d2e3f1f3dc2634eb84ee37b4c08
+SHA1: ab1317b1bed931075faad6e81e9163e26ced799a
+SHA256: 1b524d175e149866ee9402d062893760b1c303cfd817015667186a51e067b87b
+
+Package: fr.multitache.toutfermer
+Name: Tout Fermer
+Version: 1.1
+Architecture: iphoneos-arm
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 6.0), firmware (<< 7.0)
+Maintainer: Atelier 4S <local@localhost>
+Author: Atelier 4S <local@localhost>
+Description: Ajoute au multitache un bouton Tout fermer et une page de luminosite.
+Filename: ./debs/tout-fermer_1.1_iphoneos-arm.deb
+Size: 11100
+MD5sum: 7c8e0935eec1c7da4b502605ffb0399d
+SHA1: 6e17fe7de765b5bd7c212c1732d973b0e1268e61
+SHA256: 6644d2602dd85c1ee35c9d7fdb93b5bc2b7a8640dcc7614c233f7d76b27630ad
+
+Package: fr.atelier.widget
+Name: Widgets de mes apps
+Version: 1.1
+Architecture: iphoneos-arm
+Section: Tweaks
+Depends: com.chpwn.weeloader, firmware (>= 6.0), firmware (<< 7.0)
+Maintainer: Atelier 4S <local@localhost>
+Author: Atelier 4S <local@localhost>
+Description: Météo, essence et radio dans le centre de notifications.
+Filename: ./debs/widgets_1.1_iphoneos-arm.deb
+Size: 336614
+MD5sum: 175b5226e4ef269f2a032daa8567ce5d
+SHA1: 1f881902b52a2c30c9d7d9053615a88a0e7c1400
+SHA256: 82231db700ea90eefbd826ab8f8761580a68e2bd549178d3c8c034feec5c6cec
+
